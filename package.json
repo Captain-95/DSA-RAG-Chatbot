@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "@langchain/community": "^1.1.27",
+    "@langchain/core": "^1.1.40",
+    "@langchain/google-genai": "^2.1.27",
+    "@langchain/ollama": "^1.2.6",
+    "@langchain/pinecone": "^1.0.1",
+    "@langchain/textsplitters": "^1.0.1",
+    "@pinecone-database/pinecone": "^5.1.2",
+    "dotenv": "^17.4.2",
+    "groq-sdk": "^1.1.2",
+    "pdf-parse": "^1.1.4",
+    "readline-sync": "^1.4.10"
+  }
+}

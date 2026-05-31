@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+
+# Node modules
+node_modules/
+
+# Build folders
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
